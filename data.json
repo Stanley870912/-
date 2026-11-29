@@ -2962,6 +2962,80 @@
           "checked": true
         }
       }
+    },
+    {
+      "partnerId": "北一",
+      "date": "2026/11/29",
+      "items": {
+        "鳳眼糕(盒)": {
+          "count": 5,
+          "checked": true
+        },
+        "冬瓜肉餅(塊)": {
+          "count": 10,
+          "checked": true
+        },
+        "芝麻鳳梨餅(塊)": {
+          "count": 5,
+          "checked": true
+        },
+        "咖哩肉餅(包)": {
+          "count": 5,
+          "checked": true
+        },
+        "牛舌餅(箱)": {
+          "count": 2,
+          "checked": true
+        },
+        "老婆餅(甜)(包)": {
+          "count": 50,
+          "checked": true
+        },
+        "薄餅(黑胡椒)(包)": {
+          "count": 5,
+          "checked": true
+        },
+        "薄餅(黑芝麻)(包)": {
+          "count": 5,
+          "checked": true
+        },
+        "薄餅(黑糖蜂蜜)(包)": {
+          "count": 5,
+          "checked": true
+        },
+        "鳳凰酥(包)": {
+          "count": 5,
+          "checked": true
+        },
+        "蒜蓉餅(盒)": {
+          "count": 5,
+          "checked": true
+        },
+        "綠豆椪(包)": {
+          "count": 4,
+          "checked": true
+        },
+        "薑母茶(箱)": {
+          "count": 1,
+          "checked": true
+        },
+        "駝奶(箱)": {
+          "count": 1,
+          "checked": true
+        },
+        "駝奶原包裝袋(束)": {
+          "count": 1,
+          "checked": true
+        },
+        "各式貼紙(張)": {
+          "count": 100,
+          "checked": true
+        },
+        "運費(自取)": {
+          "count": 1,
+          "checked": true
+        }
+      }
     }
   ]
 }
