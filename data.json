@@ -2508,7 +2508,7 @@
       "date": "2026/12/29",
       "items": {
         "牛舌餅(箱)": {
-          "count": 6,
+          "count": 5,
           "checked": true
         },
         "綜合糕(芝杏綠)(盒)": {
@@ -2535,6 +2535,18 @@
           "count": 1,
           "checked": true
         },
+        "地瓜乾(箱)": {
+          "count": 1,
+          "checked": true
+        },
+        "蘋果乾": {
+          "count": 1,
+          "checked": true
+        },
+        "黑芝麻糕(箱)": {
+          "count": 1,
+          "checked": true
+        },
         "駝奶(箱)": {
           "count": 1,
           "checked": true
@@ -2544,6 +2556,10 @@
           "checked": true
         },
         "紅棗加核桃(箱)": {
+          "count": 1,
+          "checked": true
+        },
+        "牛扎糖蔓越莓(袋)": {
           "count": 1,
           "checked": true
         },
